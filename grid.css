@@ -1,0 +1,40 @@
+/* The Grid Container */
+.grid-container {
+  display: grid;
+  grid-template-columns: 200px 1fr; 
+  grid-template-rows: auto 1fr auto; 
+  gap: 15px;
+  padding: 15px;
+  min-height: calc(100vh - 60px); /* Fills the screen minus the navbar height */
+}
+
+/* Styling and Positioning Grid Items */
+header, aside, main, footer {
+  padding: 20px;
+  border-radius: 5px;
+}
+
+header {
+  background-color: #e2e8f0;
+  grid-column: 1 / span 2; /* Spans across both columns */
+  text-align: center;
+  font-weight: bold;
+}
+
+aside {
+  background-color: #edf2f7;
+  grid-column: 1; /* Stays in column 1 */
+}
+
+main {
+  background-color: #ffffff;
+  border: 2px solid #e2e8f0;
+  grid-column: 2; /* Stays in column 2 */
+}
+
+footer {
+  background-color: #e2e8f0;
+  grid-column: 1 / span 2; /* Spans across both columns */
+  text-align: center;
+  font-size: 0.9rem;
+}
